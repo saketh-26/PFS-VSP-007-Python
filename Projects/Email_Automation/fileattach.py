@@ -13,7 +13,7 @@ import os
 From = "saketh@codegnan.com"
 To = "balakrishnauddandam@gmail.com"
 Subject = "Email Automation using Python - Single User with Attachment"
-app_password = "tqiq frji awpd sbbd"
+app_password = "tqiq rji awpd sbbd"
 body = "In this project we well understand how Python is useful in real world apps"
 msg = MIMEMultipart()
 #print(msg)
@@ -46,6 +46,7 @@ server.quit()
 #Task : Bulk mails using Python ---> Use csv module to read mails from
 #.csv file and send mails to multipleusers
 
+#Need Gitlink on saketh@codegnan.com
 
 
 

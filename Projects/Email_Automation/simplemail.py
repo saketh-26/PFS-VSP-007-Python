@@ -11,7 +11,7 @@ print(server)
 #Start the connection
 server.starttls()
 #give your login credentials
-server.login("saketh@codegnan.com","tqiq frji awpd sbbd")
+server.login("saketh@codegnan.com","tqsiq frji awpd sbbd")
 print("Success")
 #give your desired message
 message = "This is the First mail sent using Python"

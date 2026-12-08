@@ -22,7 +22,7 @@ text = msg.as_string()
 #same as previous SMTP usage
 server = smtplib.SMTP("smtp.gmail.com",587)
 server.starttls()
-server.login(From,"tqiq frji awpd sbbd")
+server.login(From,"tqiqrji awpd sbbd")
 server.sendmail(From,To,text)
 print("Mail Sent")
 server.quit()
